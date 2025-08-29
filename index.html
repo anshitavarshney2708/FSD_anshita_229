@@ -1,6 +1,27 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <style>
+        table,th,td{
+            border:1px solid black;
+            border-radius: 10px;
+            border-style:dotted;
+            padding: 50px;
+            border-spacing: 10px;
+        }
+        td{
+            background-color: lightslategray;
+        }
+        th:nth-child(even){
+            background: red;
+        }
+        td:nth-child(even){
+             background-color: blue;
+        }
+        td:hover{
+            background-color:yellow;
+        }
+    </style>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=, initial-scale=1.0">
     <title>Document</title>
@@ -10,7 +31,32 @@
     <h2>hello</h2>
     <h3>good morning</h3>
     <h4>good</h4>
-    
-
+</body>
+<body>
+    <table style="width:100px">
+        <caption>student detail</caption>
+        <col span="1" style="background-color: green">
+        <tr>
+            <th>sno.</th>
+            <th>name</th>
+            <th>rool no.</th>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>anshita</td>
+            <td>8</td>
+         </tr>
+    </table>
+    <ol> 
+        <li>cofee</li>
+        <li>tea</li>
+        <li>milk</li>
+    </ol>
+    <dl>
+        <dl>cofee</dl>
+        <dd>- black hot drink</dd>
+        <dt>milk</dt>
+        <dd>white cold drink</dd>
+    </dl>
 </body>
 </html>
