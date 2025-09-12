@@ -1,0 +1,68 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+
+
+body{
+    margin:0;
+    font-family: Arial, Helvetica, sans-serif;
+    min-height: 10vh;
+    display: flex;
+    flex-direction: column;
+}
+header{
+    background-color: #333;
+    color: white;
+    padding: 10px 0;
+    text-align: center;
+    font-family: 'arima', cursive;
+}
+header{
+    background-color: #333;
+    color: red;
+    padding:15px 0;
+    text-align: center;
+}
+header h1{
+    margin:0;
+    font-size: 24px;
+}
+main{
+    flex:1;
+    padding: 20px;
+    background-color: blueviolet;
+}
+footer{
+    background-color: #841c4c;
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+}
+.social-icons{
+    margin: 10px;
+}
+.social-icons a{
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+    font-size: 24px;
+    transition: color 0.3s ease;
+}
+.social-icons a:hover{
+    color: #16657f;
+}
+@media (max-width: 600px){
+    header h1{
+        font-size: 20px;
+    }
+    main{
+        padding: 10px;
+    }
+    footer{
+        padding: 5px 0;
+        font-size: 14px;
+    }
+    .social-icons a{
+        font-size: 20px;
+        margin: 0 5px;
+    }
+}
